@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta property="og:title" content="ImageCompress" />
+    <meta property="og:description" content="Professional JPEG image compression tool" />
+    <meta
+      property="og:image"
+      content="https://mocha-cdn.com/og.png"
+      type="image/png"
+    />
+    <meta
+      property="og:url"
+      content="https://imagecompress.app"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:author" content="ImageCompress" />
+    <meta property="og:site_name" content="ImageCompress" />
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:site" content="@imagecompress" />
+    <meta property="twitter:title" content="ImageCompress" />
+    <meta property="twitter:description" content="Professional JPEG image compression tool" />
+    <meta
+      property="twitter:image"
+      content="https://mocha-cdn.com/og.png"
+      type="image/png"
+    />
+    <link
+      rel="shortcut icon"
+      href="https://mocha-cdn.com/favicon.ico"
+      type="image/x-icon"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="https://mocha-cdn.com/apple-touch-icon.png"
+      type="image/png"
+    />
+    <title>ImageCompress</title>
+    
+    <!-- Google AdSense Loader -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2708832535381203"
+         crossorigin="anonymous"></script>
+    
+    <style>
+      /* Floating / Sticky Ad (Bottom-Right) */
+      #floating-ad-container {
+        position: fixed;
+        bottom: 15px;
+        right: 15px;
+        width: 300px;
+        height: 250px;
+        z-index: 1000;
+        background: #fff;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        max-width: calc(100vw - 30px);
+        max-height: calc(100vh - 30px);
+      }
+      #floating-ad-container .close-btn {
+        position: absolute;
+        top: 2px;
+        right: 6px;
+        cursor: pointer;
+        font-size: 14px;
+        color: #333;
+        background: rgba(255,255,255,0.8);
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        line-height: 1;
+      }
+      
+      /* Responsive adjustments */
+      @media (max-width: 1024px) {
+        #floating-ad-container {
+          display: none !important;
+        }
+      }
+      
+      /* Ensure proper mobile responsiveness */
+      body {
+        overflow-x: hidden;
+      }
+      
+      .adsbygoogle {
+        max-width: 100%;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/react-app/main.tsx"></script>
+  </body>
+</html>
